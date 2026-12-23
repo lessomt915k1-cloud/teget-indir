@@ -1,6 +1,0 @@
-1.9.1
-164687
-984b4b66c83323ef46b915729bb5e7ccdf6f8b3bf94c8b3eb326bf5064c5f153
-Teğet her açılışta güncellemeye bakar, bir adres çalışmazsa öbürlerini dener
-Yeni sürüm çıkınca pencereyle haber verir
-Ayarlar içine elle bakmak için Güncelleme satırı geldi
