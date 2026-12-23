@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teğet'i indir</title>
+<meta name="description" content="Engelli siteleri ve uygulamaları açar. Android ve Windows için ücretsiz.">
+<meta name="theme-color" content="#16352F">
+<link rel="icon" href="simge.png">
+<style>
+@font-face{font-family:Sablon;src:url(sablon.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#16352F;color:#F1EFE4;font:18px/1.5 Sablon,system-ui,sans-serif;overflow-x:hidden}
+main{max-width:46rem;margin:0 auto;padding:0 24px 48px}
+svg{display:block;overflow:visible;width:100vw;margin-left:calc(50% - 50vw);height:clamp(15rem,42vh,22rem)}
+.nokta{offset-path:path("M-400 339 1100 -199");animation:git 14s linear infinite}
+@keyframes git{from{offset-distance:0}to{offset-distance:100%}}
+@media(prefers-reduced-motion:reduce){.nokta{animation:none}}
+h1{font-size:clamp(3rem,11vw,4.6rem);font-weight:400;line-height:1.05}
+h2{font-size:1.6rem;font-weight:400}
+.ozet{color:#C3D2C9;max-width:34rem;margin:.6rem 0 2.2rem;font-size:1.15rem}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:40px 48px}
+.dugme{display:block;text-align:center;text-decoration:none;font-size:1.25rem;padding:1rem;margin:.9rem 0 .5rem;background:#F1EFE4;color:#16352F;position:relative}
+.dugme::before,.dugme::after{content:"";position:absolute;border:0 solid #F1EFE4;pointer-events:none}
+.dugme::before{inset:0 -7px;border-width:2px 0}.dugme::after{inset:-7px 0;border-width:0 2px}
+.dugme:hover{background:#FFFDF2}.dugme:active{top:2px}
+.dugme:focus-visible{outline:3px solid #F6D860;outline-offset:9px}
+.boy{color:#A9BDB2;font-size:1rem;margin-bottom:1.2rem}
+ol{padding-left:1.5rem;display:grid;gap:.55rem;color:#DDE5DD}
+ol ::marker{color:#F6D860}
+.not{border-top:1px solid #31584E;margin-top:2.8rem;padding-top:1.4rem;color:#A9BDB2;font-size:1rem;display:grid;gap:.7rem;max-width:38rem}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 700 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Engele değmeden geçen çizgi" fill="none" stroke="#F1EFE4" stroke-width="2.6" stroke-linecap="round">
+<circle cx="386" cy="177" r="105"/><circle cx="387" cy="176" r="107" stroke-opacity=".3" stroke-width="1"/>
+<path d="M-400 339 1100 -199"/><path d="M350.5 78 386 177" stroke="#A9BDB2" stroke-width="1.5"/>
+<g fill="#F6D860" stroke="none"><circle class="nokta" r="4.5"/><circle class="nokta" r="4.5" style="animation-delay:-3.5s"/><circle class="nokta" r="4.5" style="animation-delay:-7s"/><circle class="nokta" r="4.5" style="animation-delay:-10.5s"/><circle cx="350.5" cy="70" r="7.5"/></g>
+<g fill="#A9BDB2" stroke="none" font-size="19" font-family="Sablon,sans-serif"><text x="362" y="212">engel</text></g>
+</svg>
+<h1>Teğet</h1>
+<p class="ozet">Engelli siteleri ve uygulamaları açar. Ücretsizdir, reklamı yoktur, girdiğin siteleri kaydetmez.</p>
+<div class="iki">
+<section><h2>Android</h2>
+<a class="dugme" href="Teget-11.apk" download>Telefona indir</a>
+<p class="boy">Sürüm 1.9.1, 0,2 MB</p>
+<ol><li>İnen dosyaya dokun.</li><li>Telefon sorarsa tarayıcıya yükleme izni ver.</li><li>Teğet'i aç, <b>Aç</b>'a bas ve VPN iznine Tamam de.</li></ol></section>
+<section><h2>Windows</h2>
+<a class="dugme" href="Teget-PC-6.exe" download>Bilgisayara indir</a>
+<p class="boy">Sürüm 1.5, 0,5 MB, Windows 10 ve 11 (64 bit)</p>
+<ol><li>İnen dosyayı çalıştır, yönetici iznine Evet de.</li><li>Mavi uyarı ekranı çıkarsa <b>Ek bilgi</b>, sonra <b>Yine de çalıştır</b>. Programın ücretli Windows imzası olmadığı için çıkar.</li><li><b>Aç</b>'a bas. GoodbyeDPI varsa kapatmayı teklif eder.</li></ol></section>
+</div>
+<div class="not"><p>Yeni sürüm çıkınca Teğet haber verir ve güncellemen gerekir. Windows sürümü kendini günceller.</p>
+<p>Teğet IP adresini gizlemez, VPN sunucusu değildir. IP adresinden engellenen siteleri açamaz.</p>
+<p>Windows sürümü WinDivert ağ sürücüsünü kullanır (LGPL), <a href="https://github.com/basil00/WinDivert" style="color:#F6D860">kaynağı burada</a>.</p></div>
+</main>
+</body>
+</html>
