@@ -1,6 +1,0 @@
-1.9.4
-168783
-7e18207bd58ab59a2df8ff7731dec7cef51b3508eddced2125d72cd8efdb321f
-Yeni sürüm çıkınca Teğet hemen kapanır, güncelleyince yeniden açılır
-Telefon kilitliyken Teğet açılıp kapatılamaz, önce kilidi açman gerekir
-DNS seçimindeki ve site kurallarındaki açıklamalar daha anlaşılır

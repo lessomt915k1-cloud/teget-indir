@@ -1,9 +1,7 @@
 teget-android
-14
-1.9.4
+15
+1.9.5
 168783
-7e18207bd58ab59a2df8ff7731dec7cef51b3508eddced2125d72cd8efdb321f
-Yeni sürüm çıkınca Teğet hemen kapanır, güncelleyince yeniden açılır
-Telefon kilitliyken Teğet açılıp kapatılamaz, önce kilidi açman gerekir
-DNS seçimindeki ve site kurallarındaki açıklamalar daha anlaşılır
-132fea7c4712499be30691dc4732bf55f56a522d38f758801bd49668cb5f1906c128df65fb857585ca5207c2bcbf76a44e9f3311e1d1a18d48bc10bf52b887a3
+be1c1c7eaf996c9c7e7f8f77e987ba1992007fce690126e69aca8763d82c8324
+Güncelleme gelince bağlantının kesilmesini denemek için çıktı, başka değişiklik yok
+d3bae899fffada54fdbf3eb9ea4b5a56bda7ef3479238923dbb4674a2f0b61bacb464b0c49e6501bbe57b7ff1994f7a01218ddad338f8a9507cece240dd818a5

@@ -1,0 +1,4 @@
+1.9.5
+168783
+be1c1c7eaf996c9c7e7f8f77e987ba1992007fce690126e69aca8763d82c8324
+Güncelleme gelince bağlantının kesilmesini denemek için çıktı, başka değişiklik yok
